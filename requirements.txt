@@ -1,0 +1,6 @@
+requests
+eth-utils
+python-whois
+dnspython
+tldextract
+pyyaml
