@@ -2,6 +2,12 @@
 
 A practical, free, script-based toolkit to assess whether a third‑party DApp (domain + smart contract) is genuine or suspicious. No app/website needed — runs locally as Python scripts.
 
+This project analyzes DApps by checking:
+- Smart contract verification (via Etherscan API)
+- Domain reputation (WHOIS, DNS, Google Safe Browsing, urlscan.io)
+- Community-sourced scam intelligence (CryptoScamDB)
+- Risk scoring system with heuristic flags
+
 ## Features
 - Smart contract verification (Etherscan) + proxy implementation checks
 - Domain reputation: WHOIS age, DNS, Google Safe Browsing (optional), urlscan.io (optional)
